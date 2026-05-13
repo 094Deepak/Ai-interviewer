@@ -14,5 +14,5 @@ MongoDB database integration
 Downloadable interview reports
 
 use these commands in terminal to run:
-pip install streamlit
-python -m streamlit run app.py
+>>>>pip install streamlit
+>>>>python -m streamlit run app.py
